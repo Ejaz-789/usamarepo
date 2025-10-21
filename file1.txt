@@ -1,0 +1,1 @@
+echo "ye meri pehli file hai" > file1.txt
